@@ -1,0 +1,10 @@
+{
+  "name": "ai-momotalk-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI MomoTalk Next - API Proxy Backend",
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
